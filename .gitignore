@@ -1,7 +1,18 @@
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Arquivos de configuração e logs
 .env
 last_timestamp.txt
-.venv
-.env
+
+# (Opcional) IDEs
+.vscode/
+.idea/
