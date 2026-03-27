@@ -1,0 +1,14 @@
+version: '2'
+services:
+  api:
+    scale: {SCALE}
+    network_mode: bridge
+    image: "{REGISTRY}/{IMAGE_NAME}:{IMAGE_TAG}"
+    restart: always
+    container_name: '{DNS_NAME}'
+    environment:
+      ELASTIC_URL: "${ELASTIC_URL}"
+      API_KEY: "${API_KEY}"
+      INDEX: "${INDEX}"
+      TEAMS_WEBHOOK: "${TEAMS_WEBHOOK}"
+      ENVIROMENT: "${ENVIROMENT}"
